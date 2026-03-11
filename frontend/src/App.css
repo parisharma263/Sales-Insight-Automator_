@@ -1,0 +1,187 @@
+:root {
+  --bg-color: #fefce8;
+  /* Light Lemon/Yellowish background */
+  --text-primary: #422006;
+  /* Deep brown for readability on yellow */
+  --text-secondary: #713f12;
+  --primary: #ca8a04;
+  /* Stronger lemon/gold for buttons */
+  --primary-hover: #a16207;
+  --border: #fde047;
+  /* Bright lemon border */
+  --card-bg: #ffffff;
+  --input-bg: #fefce8;
+  --success-bg: #ecfdf5;
+  --success-text: #065f46;
+  --error-bg: #fef2f2;
+  --error-text: #991b1b;
+}
+
+/* Force Light Mode Aesthetics for this specific theme requested */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#root {
+  width: 100%;
+}
+
+.app-wrapper {
+  max-width: 500px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  background-color: var(--card-bg);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px -5px rgba(202, 138, 4, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.form-container {
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.input-text {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  background-color: var(--input-bg);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.input-text:focus {
+  outline: none;
+  border-color: var(--primary);
+  background-color: #fff;
+}
+
+.file-drop {
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 2.5rem;
+  text-align: center;
+  cursor: pointer;
+  background-color: var(--input-bg);
+  transition: all 0.2s;
+}
+
+.file-drop:hover {
+  border-color: var(--primary);
+  background-color: #fef9c3;
+}
+
+.file-drop p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.file-drop.has-file {
+  border-style: solid;
+  border-color: var(--primary);
+  background-color: #fef9c3;
+}
+
+.file-drop.has-file p {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  box-shadow: 0 4px 6px -1px rgba(202, 138, 4, 0.3);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.message {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.message.success {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+  border: 1px solid #a7f3d0;
+}
+
+.message.error {
+  background-color: var(--error-bg);
+  color: var(--error-text);
+  border: 1px solid #fecaca;
+}
+
+.footer {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-top: 1rem;
+}
